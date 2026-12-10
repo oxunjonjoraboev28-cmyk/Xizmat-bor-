@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body{font-family:Onest,sans-serif;background:#f4f7ff;color:#07122b}
+@media (prefers-color-scheme:dark){body{background:#050b1c;color:#eaf0ff}}
+h1,h2,h3,.display{font-family:Unbounded,sans-serif;letter-spacing:-.03em}
+.wrap{margin-inline:auto;max-width:80rem;padding-inline:1.25rem}
+.field{border-radius:9999px;border:1px solid rgb(37 99 235 / 25%);background:#fff;padding:.75rem 1.25rem;color:#07122b;min-width:0}
+.btn{border-radius:9999px;background:#1f4fff;padding:.75rem 1.5rem;font-weight:600;color:#fff;cursor:pointer}.btn:hover{background:#07122b}
+.marquee{display:flex;width:max-content;animation:run 40s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@keyframes up{from{opacity:0;transform:translateY(60px)}}
+@supports (animation-timeline:view()){.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
+@media (prefers-reduced-motion:reduce){.marquee,.reveal{animation:none}}
